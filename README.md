@@ -29,7 +29,8 @@
 ### Account, Orders & Notifications
 | Profile, Wishlist & Notifications | Order History & Details |
 | :---: | :---: |
-| <img width="1400" height="900" alt="project-shopsmart" src="https://github.com/user-attachments/assets/e5bbb91f-edc4-4a73-9206-c189cdecc9d5" /> | <img width="1344" height="756" alt="Order and Detail" src="https://github.com/user-attachments/assets/717335b4-ba00-48df-8525-7b58b7d4a2bd" /> |
+| <img width="2048" height="1152" alt="Profile_Wishlist_Notifications" src="https://github.com/user-attachments/assets/dd873b04-2464-4ffa-bb63-baeef55d9d63" />
+ |
 
 ---
 
