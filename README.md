@@ -29,19 +29,27 @@
 ### Account, Orders & Notifications
 | Profile, Wishlist & Notifications | Order History & Details |
 | :---: | :---: |
-| <img width="2048" height="1152" alt="Profile_Wishlist_Notifications" src="https://github.com/user-attachments/assets/dd873b04-2464-4ffa-bb63-baeef55d9d63" />
- |
+| <img width="2048" height="1152" alt="Profile_Wishlist_Notifications" src="https://github.com/user-attachments/assets/dd873b04-2464-4ffa-bb63-baeef55d9d63" /> | <img width="1344" height="756" alt="Order and Detail" src="https://github.com/user-attachments/assets/717335b4-ba00-48df-8525-7b58b7d4a2bd" /> |
 
 ---
 
 ## Key Features
 
-- **Onboarding & Authentication:** Branded splash screen, multi-step onboarding carousel, sign in, sign up, forgot password, and password reset flows with input validation.
-- **Product Discovery & Filtering:** Dynamic home storefront with featured banners, category navigation (Electronics, Fashion, Home & Living, Beauty, Books, Sports), keyword search, multi-parameter filtering (price range slider, categories, brands), and rich product detail views with variant selection (storage, color, quantity).
-- **Cart & Multi-Step Checkout:** Real-time cart management with quantity adjustments, subtotal/shipping calculations, and a guided 3-step checkout flow (**Shipping Address & Delivery Method** → **Payment Method** including M-Pesa, Visa/Mastercard, PayPal, and Cash on Delivery → **Order Review & Confirmation**).
-- **Order Lifecycle & Live Tracking:** Filterable order history (*All*, *Processing*, *Shipped*, *Delivered*), itemized order detail breakdowns, and a step-by-step visual order tracking timeline.
-- **User Account & Engagement:** User profile management, saved wishlist items with stock status, and categorized in-app notifications (*Order Shipped*, *Price Drops*, *New Arrivals*, *Order Delivered*).
-- **Ktor RESTful Backend:** Lightweight, asynchronous Kotlin server handling authentication, product catalog queries, filtering, cart synchronization, order placement, and status updates.
+- **Onboarding & Authentication:**
+  - Branded splash screen and a 3-step onboarding carousel (*Discover Amazing Products*, *Fast & Secure Checkout*, *Track Your Orders*) with skip and progression controls.
+  - Sign in, sign up, forgot password, and create new password screens with real-time password strength checks (length, numeric, and special character indicators) and social auth entry points.
+- **Product Discovery, Search & Filtering:**
+  - Home storefront featuring promotional hero banners, quick category shortcuts, featured items, and bottom navigation across *Home*, *Categories*, *Cart*, *Orders*, and *Profile*.
+  - Category directory (*Electronics*, *Fashion*, *Home & Living*, *Beauty & Health*, *Books & Stationery*, *Sports & Outdoors*), keyword search results with product/category tabs, sorting, and multi-facet filtering (price range, categories, brands).
+  - Product detail and variant selection screens supporting storage tiers, color swatches, quantity steppers, stock status, pricing in `KSh`, and direct *Add to Cart* / *Buy Now* actions.
+- **Cart & Multi-Step Checkout:**
+  - Cart screen with item quantity controls, item removal, subtotal, shipping fee calculation, and total summary.
+  - Guided 3-step checkout stepper (**Shipping** → **Payment** → **Review**) supporting shipping address management, delivery speed options (*Standard Delivery* and *Express Delivery*), payment methods (*M-Pesa*, *Visa / Mastercard*, *PayPal*, *Cash on Delivery*), order placement confirmation with order ID, and live order tracking (*Order Confirmed*, *Processing*, *Shipped*, *Out for Delivery*, *Delivered*).
+- **Account, Wishlist, Orders & Notifications:**
+  - Filterable order history (*All*, *Processing*, *Shipped*, *Delivered*) and itemized order detail views with order summaries.
+  - User profile screen, wishlist view with stock availability badges, and notifications center covering order shipping updates, price drops, new arrivals, and delivery confirmations.
+- **Ktor RESTful Backend:**
+  - Asynchronous Kotlin backend service handling authentication, product catalog queries, search and filter parameters, cart state, order creation, and order status updates.
 
 ---
 
